@@ -27,6 +27,10 @@ h3. Features
 h2. Version 0.1 
 
 _Due approximately November 30_
+*Released December 2*
+
+"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.1
+"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.1
 
 The goal of 0.1 is to have a minimally functional test environment that can be used by one or two cooperating testers (i.e. Astronomers).
 
