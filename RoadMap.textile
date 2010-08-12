@@ -1,6 +1,6 @@
 This is the Cloud Scheduler Roadmap. It's designed to keep all parties interested in the development up to speed, in addition to keeping the developers on track. Please consider the road map as not written in stone, but a flexible living document.
 
-Each release of the software will be deployed to a dedicated testing platform and evaluated during the next short development cycle. The goal being trackable and incremental improvements in both quality and features. 
+Each release of the software will be deployed to a dedicated testing platform and evaluated during the next short development cycle. The goal is trackable and incremental improvements in both quality and features. 
 
 p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 
