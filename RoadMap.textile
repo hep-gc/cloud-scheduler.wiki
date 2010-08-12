@@ -115,7 +115,7 @@ h3. Goals
 
 h2(#v04). Version 0.4
 
-_Early April_
+_April 9_
 
 h3. Features
 * Improve life cycle management.
