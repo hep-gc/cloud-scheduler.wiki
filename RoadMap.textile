@@ -7,23 +7,16 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
-h2(#v00). Version 0.0 
+h2(#v05). Version 0.5
 
-_Due November 12 Firm_
-_Released November 12_
-
-"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/cloud-scheduler-0.0
-"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/cloud-scheduler-0.0
-
-This is an enhanced version of the proof of concept deployment that was demonstrated at Banff Summit 09. 
+_Early May_
 
 h3. Features
-* Booting of user created VMs when jobs are detected in the Condor queue.
-* 1:1 (VM:job) primitive scheduling algorithm.
-* Limited support for VM parameter specification (currently: memory, CPU architecture, network).
-* No VM life cycle management.
-* No fairness between users; no job priorities.
-* No more than 10 jobs at a time.
+* Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. 
+
+h3. Tasks
+
+h3. Goals
 
 h2(#v01). Version 0.1 
 
@@ -85,7 +78,26 @@ h3. Goal:
 * 100 jobs at a time, 4 minutes, multiple users ( -not very fair- first come first serve). 100% job completion.
 * 100 jobs, 4 minutes,  -using multiple cores- , different memory requirements (not guaranteed to work in fair way).
 
+h2(#v04). Version 0.4
 
+_April 9_
+"0.4 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.4
+"0.4 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.4
+
+h3. Features
+* Improve life cycle management.
+** Ensure that there are no more running VMs than jobs requiring that VM type
+** -Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. (likely low priority for Astronomers)-
+** In the event that all VM slots are full, shut down VMs to create a more fair distribution of resources
+* Add multicore VM request support for Nimbus
+* Add contextualization support (Nimbus first)
+* Improve performance and reliability
+
+h3. Tasks
+* Add multicore VM test set
+* Add job priority scheme test set
+
+h3. Goals
 
 h2(#v03). Version 0.3
 
@@ -113,37 +125,27 @@ h3. Goals
 * 1000 jobs, 4 minute jobs, single user. 100% job completion.
 * 1000 jobs, 5 competing users (with initial fairness testing).
 
-h2(#v04). Version 0.4
 
-_April 9_
-"0.4 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.4
-"0.4 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.4
 
-h3. Features
-* Improve life cycle management.
-** Ensure that there are no more running VMs than jobs requiring that VM type
-** -Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. (likely low priority for Astronomers)-
-** In the event that all VM slots are full, shut down VMs to create a more fair distribution of resources
-* Add multicore VM request support for Nimbus
-* Add contextualization support (Nimbus first)
-* Improve performance and reliability
 
-h3. Tasks
-* Add multicore VM test set
-* Add job priority scheme test set
+h2(#v00). Version 0.0 
 
-h3. Goals
+_Due November 12 Firm_
+_Released November 12_
 
-h2(#v05). Version 0.5
+"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/cloud-scheduler-0.0
+"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/cloud-scheduler-0.0
 
-_Early May_
+This is an enhanced version of the proof of concept deployment that was demonstrated at Banff Summit 09. 
 
 h3. Features
-* Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. 
+* Booting of user created VMs when jobs are detected in the Condor queue.
+* 1:1 (VM:job) primitive scheduling algorithm.
+* Limited support for VM parameter specification (currently: memory, CPU architecture, network).
+* No VM life cycle management.
+* No fairness between users; no job priorities.
+* No more than 10 jobs at a time.
 
-h3. Tasks
-
-h3. Goals
 
 
 h2. Version Next
