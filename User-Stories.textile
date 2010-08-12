@@ -1,1 +1,60 @@
-This is a stub for where we will put user stories.
+# A single user submits a single job for execution on a constrained VM
+   (a VM provided and maintained by the development team).
+# A single user submits a small number of jobs for execution on a constrained VM.  A small number
+   of jobs is the minimum of total jobs running <= number of cores available, or 10.
+# A single user submits a small number of jobs for execution on a small number of constrained VMs.
+# A single user submits a small number of jobs for execution on a user-provided VM.
+# A single user specifies memory requirements when submitting a small number of jobs for 
+   execution on a user-provided VM.
+# A single user specifies memory and number of cores requirements 
+   when submitting a small number of jobs for execution on a user-provided VM.
+# A single user specifies memory, number of cores, and scratch space 
+   requirements when submitting a small number of jobs for execution on a user-provided VM.
+# A user is informed of user-provided VM provisioning failure.
+# A small number of users submits a small number of jobs on user-provided VMs, where the VMs require
+   homogeneous architectures.
+# A small number of users submits a small number of jobs on user-provided VMs.  The number of cores
+   available is less than the number of jobs submitted.
+# A single user submits a medium total number of jobs for execution on multiple user-provided VMs, 
+   where the VMs require heterogeneous architectures.  A medium number of jobs is the maximum of 
+   5 * number of cores available, or 100.
+# A single user submits a medium total number of jobs for execution on multiple user-provided VMs, 
+   where the VMs require heterogeneous architectures.  The number of cores
+   available is less than the number of jobs submitted.
+# Multiple users submit a medium total number of jobs for execution on multiple user-provided VMs,
+   where the VMs require heterogeneous architectures.
+# Multiple users submit a medium total number of jobs for execution on multiple user-provided VMs,
+   where the VMs require heterogeneous architectures.  The number of cores
+   available is less than the number of jobs submitted.
+# Multiple users submit a large total number of jobs for execution on multiple user-provided VMs,
+   where the VMs require heterogeneous architectures.  A large number of jobs is the maximum of 
+   50 * number of cores available, or 1000.
+# Multiple users submit a large total number of jobs for execution on multiple user-provided VMs,
+   where the VMs require heterogeneous architectures.  The number of cores
+   available is less than the number of jobs submitted.
+# Multiple users specify memory requirements when submitting a medium number of jobs for execution on 
+   user-provided VMs.
+# Multiple users specify memory and number of cores requirements when 
+   submitting a medium number of jobs for execution on user-provided VMs.
+# Multiple users specify memory, number of cores, and scratch space 
+   requirements when submitting a medium number of jobs for execution on user-provided VMs.
+# A single user submits a high-priority job for execution on a user-provided VM, to a job queue with a 
+   medium number of waiting entries.  The high-priority job is submitted for execution within a 
+   reasonable timeframe.
+# Each of multiple users submits a high-priority job for execution on a user-provided VM, 
+   to a job queue with a medium number of waiting entries.  The high-priority jobs are submitted for 
+   execution within a reasonable timeframe.
+# An administrator configures the provisioning system to use a single test bed cluster.
+# An administrator configures the provisioning system to use a single test bed cluster, where the
+   processing nodes have 32-bit and 64-bit architecture.
+# An administrator configures the provisioning system to use two test bed clusters, where the
+   processing nodes have 32-bit and 64-bit architecture.
+# An administrator triggers a configuration update of the provisioning system.
+# An administrator configures the provisioning system to use a single production cluster.
+# An administrator configures the provisioning system to use a multiple production clusters.
+# A user submits a job for execution, where the job requires access to services external to the VM.
+# An administrator audits VM network traffic.
+# A user optimizes data access for job execution, by specifying the physical cluster for execution, as 
+   part of job submission.
+# A user deletes a queued job.
+# A user deletes a running job.
