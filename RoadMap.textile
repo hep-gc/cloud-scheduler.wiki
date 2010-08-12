@@ -120,7 +120,7 @@ _April 9_
 h3. Features
 * Improve life cycle management.
 ** Ensure that there are no more running VMs than jobs requiring that VM type
-** Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. (likely low priority for Astronomers)
+** -Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. (likely low priority for Astronomers)-
 ** In the event that all VM slots are full, shut down VMs to create a more fair distribution of resources
 * Add multicore VM request support for Nimbus
 * Add contextualization support (Nimbus first)
@@ -128,6 +128,17 @@ h3. Features
 h3. Tasks
 * Add multicore VM test set
 * Add job priority scheme test set
+
+h3. Goals
+
+h2(#v05). Version 0.5
+
+_Early May_
+
+h3. Features
+* Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. 
+
+h3. Tasks
 
 h3. Goals
 
