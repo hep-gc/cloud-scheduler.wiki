@@ -13,8 +13,10 @@ h2(#v06). Version 0.6
 _June_
 
 h3. Features
-* Allow Cloud Scheduler to use proxy certificates, and boot VMs with user's certs, rather than community certs
-* Integration of the Cloud Aggregator tool to get up to date cloud information.
+* Allow Cloud Scheduler to boot VMs with submitting user's proxy certificates, rather than community certs
+* Integration of the Cloud Aggregator tool to get up to date cloud information
+* Investigate using EC2 spot pricing
+* Make Job and Resource pool thread-safe
 
 h2(#v05). Version 0.5
 
