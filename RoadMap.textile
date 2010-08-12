@@ -9,21 +9,24 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2(#v08). Version 0.8
 
-_TBA_
+_End of August or early September_
 
 h3. Features
 
  * High priority jobs - "issue #111":http://github.com/hep-gc/cloud-scheduler/issues/issue/111
  * Create Scheduling plugin system - "issue #98":http://github.com/hep-gc/cloud-scheduler/issues/issue/98
  * Allow Cloud Scheduler to boot VMs with submitting user's proxy certificates, rather than community certs - "issue #97":http://github.com/hep-gc/cloud-scheduler/issues/issue/97
+ * Graceful Shutdown of VMs
+ * Allow multiple jobs per VM - "issue #94":http://github.com/hep-gc/cloud-scheduler/issues/issue/94
 
 h2(#v07). Version 0.7
 
 _early August_
+"0.7 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.7
+"0.7 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.7
 
 h3. Features
 
- * Allow multiple jobs per VM - "issue #94":http://github.com/hep-gc/cloud-scheduler/issues/issue/94
  * Reduce Memory consumption with thousands of jobs / Hundreds of VMs
  * Shutdown of Machines that fail to register with Condor - "issue #116":http://github.com/hep-gc/cloud-scheduler/issues/closed#issue/116
  * Better support for Eucalyptus
