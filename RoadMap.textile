@@ -93,6 +93,9 @@ _Due approximately January 29_
 _Pushed to February 5_
 _Released Feb 8_
 
+"0.3 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.3
+"0.3 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.3
+
 h3. Features
 
 * Anti-starvation model for job fairness and throttling.
