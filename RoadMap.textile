@@ -9,7 +9,7 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2. Version 0.0
 
-_Due November 12 Firm_
+_Due November 12 Firm_ (done)
 
 "Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/cloud-scheduler-0.0
 "Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/cloud-scheduler-0.0
