@@ -25,6 +25,7 @@ h3. Features
 ** Right now, polling a condor schedd with 3000 jobs takes 20-30 minutes (!) which causes n VMs to take ~30*n minutes to start.
 * Option for graceful shutdown of VMs so running jobs will not be interrupted by Cloud Scheduler shutting down VMs to redistribute resources
 * Feature to have a VM stay around for a set time after jobs finish. +VMKeepAlive = "minutes" - primarily for testing/debugging where jobs may need to resubmitted
+ * cloud_status can display information about jobs
 
 h3. Tasks
 
