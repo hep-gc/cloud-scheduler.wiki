@@ -3,6 +3,7 @@ We've created an Amazon EC2 AMI to test out Cloud Scheduler. To run it, you'll n
 First, create a cloudscheduler security group. We do this to avoid changing any of your default security settings.
 
 bc. $ ec2addgrp cloudscheduler -d "Used for Cloud Scheduler"
+$ ec2auth cloudscheduler -P icmp -t "-1:-1"
 $ ec2auth cloudscheduler -P tcp -p 22
 $ ec2auth cloudscheduler -P tcp -p 40000-40050
 $ ec2auth cloudscheduler -P udp -p 40000-40050
