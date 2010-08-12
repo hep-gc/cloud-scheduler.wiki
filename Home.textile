@@ -39,6 +39,7 @@ Contact us if you're interested in knowing more.
 h2. Where are We Now?
 
 Right now, we're moving from the proof of concept phase to something that someone might actually use.
-Source
+
+h2. Source
 
 We keep the source on GitHub. Feel free to take a look at it. It's GPLv3 and Apache v2 dual-licensed.
