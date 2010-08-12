@@ -76,6 +76,7 @@ h3. Features
 ** Improvements will be based on the lessons learned during 0.1
 ** Astronomer input will be required to determine what is an improvement.
 * -First attempt at basic fairness and throttling-
+* _blank space partition support_
 
 h3. Tasks
 * -Second Draft of Software Design Specification-
