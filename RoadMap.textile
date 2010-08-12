@@ -14,7 +14,7 @@ _Due November 12 Firm_
 "Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/cloud-scheduler-0.0
 "Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/cloud-scheduler-0.0
 
-This is the proof of concept deployment that was demonstrated at Banff Summit 09. 
+This is an enhanced version of the proof of concept deployment that was demonstrated at Banff Summit 09. 
 
 h3. Features
 * Booting of user created VMs when jobs are detected in the Condor queue.
