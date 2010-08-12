@@ -102,6 +102,7 @@ h3. Goals
 
 
 h2. Version 0.4
+
 _Due date undecided_
 
 h3. Features
