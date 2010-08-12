@@ -44,6 +44,7 @@ h3. Tasks
 
 h3. Goal
 * 100 total jobs in the system at one time. No fairness between users.
+* Make sure we have 100% job completion.
 
 h2. Version 0.2
 
@@ -64,7 +65,8 @@ h3. Tasks
 * Second Draft of Software Design Specification
 
 h3. Goal: 
-* 100 jobs at a time, multiple users (not very fair)
+* 100 jobs at a time, 4 minutes, multiple users (not very fair). 100% job completion.
+* 100 jobs, 4 minutes, using multiple cores, different memory requirements (not guaranteed to work in fair way)
 
 
 
@@ -75,8 +77,14 @@ _Due approximately January 29_
 h3. Features
 * Pull dynamic cloud resource information from MDS
 * Anti-starvation model for job fairness and throttling
+* Worst case VM scheduling such that there is an even distribution between between users of VM slots.
 
 h3. Tasks
-* Fair schduling to first order for multiple users,  with 100 jobs each. Note that we don't expect perfectly fair scheduling to occur.
+* Fair scheduling to first order for multiple users,  with 100 jobs each. Note that we don't expect perfectly fair scheduling to occur.
 
-h2. Later versions...
+h3. Goals
+* 1000 jobs, 4 minute jobs, single user. 100% job completion.
+* 1000 jobs, 5 competing users (not guaranteed to work fairly)
+
+h2. Placeholde version
+* high prority jobs, something like either an express queue or alternatively preemption, or in SGE term override queue. THis is important for things like night to night to night processing.
