@@ -86,5 +86,5 @@ h3. Goals
 * 1000 jobs, 4 minute jobs, single user. 100% job completion.
 * 1000 jobs, 5 competing users (not guaranteed to work fairly)
 
-h2. Placeholde version
-* high prority jobs, something like either an express queue or alternatively preemption, or in SGE term override queue. THis is important for things like night to night to night processing.
+h2. Placeholder version
+* high priority jobs, something like either an express queue or alternatively preemption, or in SGE term override queue. This is important for things like night to night to night processing.
