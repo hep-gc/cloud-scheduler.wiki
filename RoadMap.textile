@@ -10,7 +10,7 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2(#v06). Version 0.6
 
-_June_
+_End of June_
 
 h3. Features
 * Allow Cloud Scheduler to boot VMs with submitting user's proxy certificates, rather than community certs - "issue #97":http://github.com/hep-gc/cloud-scheduler/issues/issue/97
