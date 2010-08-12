@@ -2,7 +2,7 @@ This is the Cloud Scheduler Roadmap. It's designed to keep all parties intereste
 
 Each release of the software will be deployed to a dedicated testing platform and evaluated during the next short development cycle. The goal being trackable and incremental improvements in both quality and features. 
 
-!http://hep-gc.github.com/cloud-scheduler/roadmap.png!
+=!http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev master branches.
