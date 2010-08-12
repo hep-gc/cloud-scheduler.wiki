@@ -113,29 +113,21 @@ h3. Goals
 * 1000 jobs, 4 minute jobs, single user. 100% job completion.
 * 1000 jobs, 5 competing users (with initial fairness testing).
 
-h2. Version 0.3.1
+h2. Version 0.4
+
+_Early April_
 
 h3. Features
 * Improve life cycle management.
 ** Ensure that there are no more running VMs than jobs requiring that VM type
+** Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. (likely low priority for Astronomers)
+** In the event that all VM slots are full, shut down VMs to create a more fair distribution of resources
 * Add multicore VM request support for Nimbus
+* Add contextualization support (Nimbus first)
 
 h3. Tasks
 * Add multicore VM test set
 * Add job priority scheme test set
-
-
-h2. Version 0.4
-
-_Mar 5_
-
-h3. Features
-* Improve life cycle management
-** Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. (likely low priority for Astronomers)
-** In the event that all VM slots are full, shut down VMs to create a more fair distribution of resources
-* Add contextualization support (Nimbus first)
-
-h3. Tasks
 
 h3. Goals
 
