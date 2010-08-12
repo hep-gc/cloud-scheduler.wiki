@@ -52,7 +52,8 @@ h3. Features
 * Pull dynamic cloud resource information from MDS
 * Anti-starvation model for job fairness and throttling
 
-h3.
+h3. Tasks
+
 * Fair schduling to first order for multiple users,  with 100 jobs each. Note that we don't expect perfectly fair scheduling to occur.
 
-h3. Later versions...
+h2. Later versions...
