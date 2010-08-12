@@ -1,6 +1,6 @@
 Submitting a job for use with Cloud Scheduler is very similar to submitting a job for use with a regular Condor Scheduler. It would be helpful to read through "Chapter 2":http://www.cs.wisc.edu/condor/manual/v7.5/2_Users_Manual.html of the Condor Manual for help on submitting jobs to Condor.
 
-Jobs meant to be run by VMs started by Cloud Scheduler need a few extra parameters to work properly. These are (Required parameters are in *bold*:
+Jobs meant to be run by VMs started by Cloud Scheduler need a few extra parameters to work properly. These are (Required parameters are in *bold*):
 
 
 * *Requirements = VMType =?= "your.vm.type"* : The type of VM that the job must run on. This is a custom attribute of the VM advertised to the Condor central manager. It should be specified on the VM's condor_config or condor_config.local file.
