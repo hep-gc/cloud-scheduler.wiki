@@ -60,8 +60,8 @@ _Due approximately December 18th_
 _Pushed to January 8_
 _Released January 11_
 
-"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.2
-"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.2
+"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.2.1
+"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.2.1
 
 
 In this release we make sure that we can boot VMs on all likely IaaS software. We improve our interactions with OpenNebula and Eucalyptus.
