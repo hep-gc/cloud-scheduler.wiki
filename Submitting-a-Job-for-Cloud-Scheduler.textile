@@ -11,35 +11,24 @@ Jobs meant to be run by VMs started by Cloud Scheduler need a few extra paramete
 * VMMem : The amount of RAM that the VM requires.
 * VMNetwork : The type of networking required for your VM. Only used with Nimbus. Corresponds to Nimbus's network pool.
 
-*A sample job file:*
+h2. A sample job
 
-<verbatim>
-####################                    
-# Condor job submission file for Cloud Scheduler Testing
-####################                                                    
-
-# Astronomy-job specifications
+bc. # Regular Condor Attributes
 Universe   = vanilla
-Executable = red.sh
-Arguments  = W3-3+3 W3%2D3%2B3
-Log        = red10.log
-Output     = red10.out
-Error      = red10.error
+Executable = script.sh
+Arguments  = one two three
+Log        = script.log
+Output     = script.out
+Error      = script.error
 should_transfer_files = YES
 when_to_transfer_output = ON_EXIT
-
 # Run-environment requirements
-Requirements = VMType =?= "red"
-+VMName        = "Red10"
-+VMNetwork     = "private"
+Requirements = VMType =?= "vm.for.script"
++VMLoc         = "http://repository.tld/your.vm.img.gz"
++VMAMI = "ami-dfasfds"
 +VMCPUArch     = "x86"
-+VMLoc         = "http://vmrepo.phys.uvic.ca/vms/red.img.gz"
-+VMMem         = "512"
 +VMCPUCores    = "1"
++VMNetwork     = "private"
++VMMem         = "512"
 +VMStorage     = "20"
-
 Queue
-</verbatim>
-
-
--- Main.DuncanPenfoldBrown - 2009-06-12
