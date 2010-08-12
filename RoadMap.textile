@@ -41,7 +41,7 @@ h3. Features
 ** For example, VM life cycle managed by a default "time-to-live," after which the VM will be destroyed if not busy (executing jobs).
 ** Alternatively, a simple VM life cycle scheme in which a VM is shut down when no jobs exist that require its VM type.
 * Basic balanced scheduling between clusters. This should be considered a rudimentary first effort.
-* Able to boot VMs on Amazon EC2. 
+* -Able to boot VMs on Amazon EC2-. 
 
 h3. Tasks
 * First draft of Software Design Specification (SDS)
