@@ -1,1 +1,6 @@
-h1. 
+This is a quick guide explaining how to do a Cloud Scheduler release. A release consists of a few things:
+
+# Merging the dev branch to the master branch
+# Tagging this merged commit as the release version
+# Adding links to the download and the tag to the roadmap page
+# Increment version number in source code
