@@ -8,7 +8,7 @@ h3. Features
 * Basic scheduling heuristic to boot x number of VMs for a set of jobs
 ** For example, job mapping n jobs to 1 vm. Version 0.0 is an unsophisticated 1:1 mapping.
 * Improved VM life cycle management
-** Configurable life cycle management. For example, the time to keep VMs running after job queues are empty.
+** For example, configurable time to keep VMs running after job queues are empty.
 * Basic balanced scheduling between clusters. This should be considered a rudimentary first effort.
 * Able to boot VMs on EC2-like clusters focusing on Eucalyptus. 
 
@@ -16,7 +16,7 @@ h3. Tasks
 * First draft of Software Design Specification (SDS)
 * Fully Documented install process
 * Expose all useful configuration options in configuration file.
-** Document this
+* Document all configuration options
 
 h3. Goal
 * 100 jobs from one user at a time. No fairness between users.
@@ -25,11 +25,15 @@ h2. Version 0.2
 
 _Due December 18th?_
 
+In this release we make sure that we can boot VMs on all likely IaaS software. We improve our interactions with OpenNebula and Eucalyptus.
+
 h3. Features
 * Improved support for EC2-like clusters (Include OpenNebula)
 ** Make sure we can use the query api with OpenNebula, and support the differences in the connection details.
 * Give user ability to request multiple cores, scratch space when submitting a Condor Job
-* More sophisticated life cycle management. Exact changes necessary should be more obvious at release of 0.1
+* Refined life cycle management. 
+** Improvements will be based on the lessons learned during 0.1
+** Astronomer input will be required to determine what is an improvement.
 * First attempt at basic fairness and throttling 
 
 h3. Tasks
