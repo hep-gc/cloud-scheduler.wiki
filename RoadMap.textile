@@ -124,6 +124,7 @@ h3. Features
 ** In the event that all VM slots are full, shut down VMs to create a more fair distribution of resources
 * Add multicore VM request support for Nimbus
 * Add contextualization support (Nimbus first)
+* Improve performance and reliability
 
 h3. Tasks
 * Add multicore VM test set
