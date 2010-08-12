@@ -12,7 +12,8 @@ h2(#v05). Version 0.5
 _Early May_
 
 h3. Features
-* Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. 
+* Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time.
+* Allow Cloud Scheduler to use proxy certificates, and boot VMs with user's certs, rather than community certs
 
 h3. Tasks
 
