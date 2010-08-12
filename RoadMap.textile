@@ -116,6 +116,8 @@ h3. Goals
 h2(#v04). Version 0.4
 
 _April 9_
+"0.4 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.4
+"0.4 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.4
 
 h3. Features
 * Improve life cycle management.
