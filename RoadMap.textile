@@ -10,12 +10,14 @@ Development will occur on the dev branch and be merged into the master branch be
 h2(#v07). Version 0.7
 
 _end of July_
+
 h3. Features
  * High priority jobs - "issue #111":http://github.com/hep-gc/cloud-scheduler/issues/issue/111
  * Allow multiple jobs per VM - "issue #94":http://github.com/hep-gc/cloud-scheduler/issues/issue/94
  * Create Scheduling plugin system - "issue #98":http://github.com/hep-gc/cloud-scheduler/issues/issue/98
  * Allow Cloud Scheduler to boot VMs with submitting user's proxy certificates, rather than community certs - "issue #97":http://github.com/hep-gc/cloud-scheduler/issues/issue/97
  * Reduce Memory consumption with thousands of jobs
+ * Shutdown of Machines that fail to register with Condor - "issue #116":http://github.com/hep-gc/cloud-scheduler/issues/closed#issue/116
 
 h2(#v06). Version 0.6
 
