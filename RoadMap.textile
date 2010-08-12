@@ -56,6 +56,7 @@ h3. Goal
 h2. Version 0.2
 
 _Due approximately December 18th_
+_Pushed to January 8_
 
 In this release we make sure that we can boot VMs on all likely IaaS software. We improve our interactions with OpenNebula and Eucalyptus.
 
@@ -81,6 +82,7 @@ h3. Goal:
 h2. Version 0.3
 
 _Due approximately January 29_
+_Pushed to February 5_
 
 h3. Features
 
