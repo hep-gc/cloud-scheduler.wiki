@@ -1,14 +1,36 @@
 h2. Version 0.1 
 
-_Due November..._
+_Due November 27_
 
-* Feature 1
-* Feature 2
+* Basic scheduling heuristic to boot a number of VMs for a set of jobs
+** For example, something smarter than the current 1:1 mapping of jobs to VMs
+* Fully Documented install process
+* Expose all useful configuration options in configuration file.
+** Document this
+* Simple VM life cycle management
+** Something slightly smarter than leaving all VMs booted until all jobs are done
+* Basic, first try balanced scheduling between clusters
+* Basic support for EC2-like clusters (Focus on Eucalyptus)
+* First draft of SDS
+* Goal: 10 jobs from one user at a time
 
 h2. Version 0.2
 
-_Due December..._
+_Due end of December_
+
+* Improved support for EC2-like clusters (Include OpenNebula)
+* Give user ability to request multiple cores, scratch space
+* More sophisticated life cycle management 
+** Exact changes necessary should be more obvious at release of 0.1
+* Second Draft of SDS
+* Goal: 100 jobs at a time, multiple users (not very fair)
+** Try to do some basic fairness and throttling 
+
 
 h2. Version 0.3
 
-_Due December..._
+_Due end of January..._
+
+* Get cloud resource information from MDS
+* Anti-starvation model for job fairness and throttling
+* Goal: fairish scheduling for multiple users, on the order of 100 jobs each
