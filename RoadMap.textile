@@ -13,10 +13,13 @@ h3. Features
  * High priority jobs - "issue #111":http://github.com/hep-gc/cloud-scheduler/issues/issue/111
  * Allow multiple jobs per VM - "issue #94":http://github.com/hep-gc/cloud-scheduler/issues/issue/94
  * Create Scheduling plugin system - "issue #98":http://github.com/hep-gc/cloud-scheduler/issues/issue/98
+ * Reduce Memory consumption with thousands of jobs
 
 h2(#v06). Version 0.6
 
-_End of June_
+_June 30_
+"0.6 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.6
+"0.6 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.6
 
 h3. Features
 * Add additional resources without causing service interruptions - "issue #102":http://github.com/hep-gc/cloud-scheduler/issues/issue/102
