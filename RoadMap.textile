@@ -150,7 +150,7 @@ h3. Features
 
 
 
-h2. Version Next
+h2. Future Work
 * Investigate supporting OpenNebula as its query API matures (outstanding bugs must be fixed).
 * Pull dynamic cloud resource information from MDS (need to investigate MDS replacements).
 * Support a more sophisticated job priority scheme.
