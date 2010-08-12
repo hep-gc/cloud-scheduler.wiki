@@ -152,6 +152,7 @@ h3. Features
 
 
 h2. Future Work
+* Graceful shutdown of VMs for load balancing (eg. not killing jobs)
 * Investigate supporting OpenNebula as its query API matures (outstanding bugs must be fixed).
 * Pull dynamic cloud resource information from MDS (need to investigate MDS replacements).
 * Support a more sophisticated job priority scheme.
