@@ -113,7 +113,7 @@ h3. Goals
 * 1000 jobs, 4 minute jobs, single user. 100% job completion.
 * 1000 jobs, 5 competing users (with initial fairness testing).
 
-h2. Version 0.4
+h2(#v04). Version 0.4
 
 _Early April_
 
