@@ -14,6 +14,7 @@ _June_
 
 h3. Features
 * Allow Cloud Scheduler to use proxy certificates, and boot VMs with user's certs, rather than community certs
+* Integration of the Cloud Aggregator tool to get up to date cloud information.
 
 h2(#v05). Version 0.5
 
