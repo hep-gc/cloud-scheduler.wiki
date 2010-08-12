@@ -85,6 +85,12 @@ p.
 
 p. 
 
+* Maintain a history of job execution (HLD 3.4.1.8)
+* Identify CPU resources consumed by user (HLD 3.4.1.8)
+* Check properties of queued jobs (priority + ?) (HLD 3.4.1.8)
+
+p. 
+
 References
 
 * CND - CANFAR Network Design
