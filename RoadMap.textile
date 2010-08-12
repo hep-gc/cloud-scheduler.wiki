@@ -83,7 +83,7 @@ h2. Version 0.3
 _Due approximately January 29_
 
 h3. Features
-* Pull dynamic cloud resource information from MDS
+
 * Anti-starvation model for job fairness and throttling
 * Worst case VM scheduling such that there is an even distribution between between users of VM slots.
 
@@ -95,6 +95,7 @@ h3. Goals
 * 1000 jobs, 5 competing users (not guaranteed to work fairly)
 
 h2. Version Next
+* Pull dynamic cloud resource information from MDS (need to investigate MDS replacements).
 * high priority jobs
 ** something like either an express queue or alternatively preemption, or in SGE term override queue. This is important for things like night to night to night processing.
 * Save persistence data between application runs
