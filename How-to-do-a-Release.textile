@@ -19,7 +19,10 @@ $
 h1. 2. Tag merged commit as release version
 
 bc. $ git tag x.x
-$ git push origin master --tags
+
+h1. 3. Push changes to github
+
+bc. $ git push origin master --tags
 To git@github.com:hep-gc/cloud-scheduler.git
    d41aa2e..ecb055d  master -> master
  * [new tag]         x.x -> x.x
