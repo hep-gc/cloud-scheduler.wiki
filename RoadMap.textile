@@ -23,6 +23,8 @@ h3. Features
 h2(#v05). Version 0.5
 
 _May 20_
+"0.5 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.5
+"0.5 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.5
 
 h3. Features
 * Move job polling and VM polling to their own threads for better responsiveness
