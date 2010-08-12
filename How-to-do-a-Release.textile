@@ -34,6 +34,6 @@ Tag link pattern: http://github.com/hep-gc/cloud-scheduler/tree/*x.x*
 
 h1. 4. Increment version number in source code
 
-Our version number is hard coded in two places in our code: the README and in cloudscheduler/__version__.py. Edit both these files in the dev branch to make this the version number for the next release, and push this back to github.
+Our version number is hard coded in two places in our code: the README and in cloudscheduler/==__version__==.py. Edit both these files in the dev branch to make this the version number for the next release, and push this back to github.
 
 Done!
