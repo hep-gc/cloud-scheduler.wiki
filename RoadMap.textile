@@ -91,13 +91,16 @@ h2. Version 0.3
 
 _Due approximately January 29_
 _Pushed to February 5_
+_Released Feb 8_
 
 h3. Features
 
 * Anti-starvation model for job fairness and throttling.
 * Worst case VM scheduling such that there is an even distribution between between users of VM slots.
 * Improve life cycle management.
-** Ensure that there are no more running VMs than jobs requiring that VM type.
+** -Ensure that there are no more running VMs than jobs requiring that VM type-.
+** Clean shutdown of VMs to support cleaner status for Condor.
+* %{color:green}Job priority on per user basis%
 
 h3. Tasks
 * Fair scheduling to first order for multiple users,  with 100 jobs each. Note that we don't expect perfectly fair scheduling to occur.
