@@ -29,7 +29,8 @@ h3. Features
 * Basic scheduling heuristic to boot x number of VMs for a set of jobs
 ** For example, job mapping n jobs to 1 vm. Version 0.0 is an unsophisticated 1:1 mapping.
 * Improved VM life cycle management
-** For example, configurable time to keep VMs running after job queues are empty.
+** For example, VM life cycle managed by a default "time-to-live," after which the VM will be destroyed if not busy (executing jobs).
+** Alternatively, a simple VM life cycle scheme in which a VM is shut down when no jobs exist that require its VM type.
 * Basic balanced scheduling between clusters. This should be considered a rudimentary first effort.
 * Able to boot VMs on EC2-like clusters focusing on Eucalyptus. 
 
@@ -40,7 +41,7 @@ h3. Tasks
 * Document all configuration options
 
 h3. Goal
-* 100 jobs from one user at a time. No fairness between users.
+* 100 total jobs in the system at one time. No fairness between users.
 
 h2. Version 0.2
 
