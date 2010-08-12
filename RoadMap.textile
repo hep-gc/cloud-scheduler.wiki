@@ -18,66 +18,6 @@ h3. Tasks
 
 h3. Goals
 
-h2(#v01). Version 0.1 
-
-_Due approximately November 30_
-_Released December 2_
-
-"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.1
-"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.1
-
-The goal of 0.1 is to have a minimally functional test environment that can be used by one or two cooperating testers (i.e. Astronomers).
-
-h3. Features
-* Basic scheduling heuristic to boot x number of VMs for a set of jobs
-** For example, job mapping n jobs to 1 vm. Version 0.0 is an unsophisticated 1:1 mapping.
-* Improved VM life cycle management
-** For example, VM life cycle managed by a default "time-to-live," after which the VM will be destroyed if not busy (executing jobs).
-** Alternatively, a simple VM life cycle scheme in which a VM is shut down when no jobs exist that require its VM type.
-* Basic balanced scheduling between clusters. This should be considered a rudimentary first effort.
-* -Able to boot VMs on Amazon EC2-. 
-
-h3. Tasks
-* First draft of Software Design Specification (SDS)
-* Fully Documented install process
-* Expose all useful configuration options in configuration file.
-* Document all configuration options
-
-h3. Goal
-* 100 total jobs in the system at one time. No fairness between users.
-* Make sure we have 100% job completion.
-
-h2(#v02). Version 0.2
-
-_Due approximately December 18th_
-_Pushed to January 8_
-_Released January 11_
-
-"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.2.1
-"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.2.1
-
-
-In this release we make sure that we can boot VMs on all likely IaaS software. We improve our interactions with OpenNebula and Eucalyptus.
-
-h3. Features
-* Improved support for EC2-like clusters including -OpenNebula- and Eucalyptus.
-** _Amazon EC2 support added_.
-** Make sure we can support the differences in the connection details between the cluster software.
-* Give user ability to request multiple cores and scratch space when submitting a Condor Job.
-* Improve life cycle management. 
-** Eliminate VM instances when no jobs require them.
-** Improvements will be based on the lessons learned during 0.1
-** Astronomer input will be required to determine what is an improvement.
-* -First attempt at basic fairness and throttling-
-* _blank space partition support_
-
-h3. Tasks
-* -Second Draft of Software Design Specification-
-
-h3. Goal: 
-* 100 jobs at a time, 4 minutes, multiple users ( -not very fair- first come first serve). 100% job completion.
-* 100 jobs, 4 minutes,  -using multiple cores- , different memory requirements (not guaranteed to work in fair way).
-
 h2(#v04). Version 0.4
 
 _April 9_
@@ -124,6 +64,68 @@ h3. Tasks
 h3. Goals
 * 1000 jobs, 4 minute jobs, single user. 100% job completion.
 * 1000 jobs, 5 competing users (with initial fairness testing).
+
+h2(#v02). Version 0.2
+
+_Due approximately December 18th_
+_Pushed to January 8_
+_Released January 11_
+
+"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.2.1
+"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.2.1
+
+
+In this release we make sure that we can boot VMs on all likely IaaS software. We improve our interactions with OpenNebula and Eucalyptus.
+
+h3. Features
+* Improved support for EC2-like clusters including -OpenNebula- and Eucalyptus.
+** _Amazon EC2 support added_.
+** Make sure we can support the differences in the connection details between the cluster software.
+* Give user ability to request multiple cores and scratch space when submitting a Condor Job.
+* Improve life cycle management. 
+** Eliminate VM instances when no jobs require them.
+** Improvements will be based on the lessons learned during 0.1
+** Astronomer input will be required to determine what is an improvement.
+* -First attempt at basic fairness and throttling-
+* _blank space partition support_
+
+h3. Tasks
+* -Second Draft of Software Design Specification-
+
+h3. Goal: 
+* 100 jobs at a time, 4 minutes, multiple users ( -not very fair- first come first serve). 100% job completion.
+* 100 jobs, 4 minutes,  -using multiple cores- , different memory requirements (not guaranteed to work in fair way).
+
+
+
+h2(#v01). Version 0.1 
+
+_Due approximately November 30_
+_Released December 2_
+
+"Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.1
+"Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.1
+
+The goal of 0.1 is to have a minimally functional test environment that can be used by one or two cooperating testers (i.e. Astronomers).
+
+h3. Features
+* Basic scheduling heuristic to boot x number of VMs for a set of jobs
+** For example, job mapping n jobs to 1 vm. Version 0.0 is an unsophisticated 1:1 mapping.
+* Improved VM life cycle management
+** For example, VM life cycle managed by a default "time-to-live," after which the VM will be destroyed if not busy (executing jobs).
+** Alternatively, a simple VM life cycle scheme in which a VM is shut down when no jobs exist that require its VM type.
+* Basic balanced scheduling between clusters. This should be considered a rudimentary first effort.
+* -Able to boot VMs on Amazon EC2-. 
+
+h3. Tasks
+* First draft of Software Design Specification (SDS)
+* Fully Documented install process
+* Expose all useful configuration options in configuration file.
+* Document all configuration options
+
+h3. Goal
+* 100 total jobs in the system at one time. No fairness between users.
+* Make sure we have 100% job completion.
 
 
 
