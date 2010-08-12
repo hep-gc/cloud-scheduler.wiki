@@ -1,6 +1,6 @@
 h2. Version 0.1 
 
-_Due November 27_
+_Due November 30_
 
 * Basic scheduling heuristic to boot a number of VMs for a set of jobs
 ** For example, something smarter than the current 1:1 mapping of jobs to VMs
@@ -16,7 +16,7 @@ _Due November 27_
 
 h2. Version 0.2
 
-_Due end of December_
+_Due December 18th?_
 
 * Improved support for EC2-like clusters (Include OpenNebula)
 * Give user ability to request multiple cores, scratch space
@@ -29,8 +29,10 @@ _Due end of December_
 
 h2. Version 0.3
 
-_Due end of January..._
+_Due January 29_
 
 * Get cloud resource information from MDS
 * Anti-starvation model for job fairness and throttling
 * Goal: fairish scheduling for multiple users, on the order of 100 jobs each
+
+h3. Later versions...
