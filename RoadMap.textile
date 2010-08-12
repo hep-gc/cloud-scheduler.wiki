@@ -18,6 +18,7 @@ h3. Features
 * Investigate using EC2 spot pricing
 * Make Job and Resource pool thread-safe
 * Allow multiple jobs per VM
+* Show VM hostname in cloud_status -m
 
 h2(#v05). Version 0.5
 
