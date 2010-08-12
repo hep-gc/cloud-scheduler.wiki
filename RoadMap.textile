@@ -131,19 +131,19 @@ h2. Version Next
 
 h3. Yellow Sticky Features:
 
-
+ 
 * Deployment of Cloud Scheduler to provisioning system test bed with dynamic configuration querying. (MOU 4)
 * Trigger dynamic configuration update of deployed Cloud Scheduler. (HLD 3.4.2.4)
 * Continuous update of Cloud Scheduler resources.
-* Deployment of Cloud Scheduler to a single production cluster with dynamic configuration querying (Beta1). (MOU 5)
-* Deployment of Cloud Scheduler to multiple production clusters with dynamic configuration querying (Beta2). (MOU 6)
+* %{color:red}Deployment of Cloud Scheduler to a single production cluster with dynamic configuration querying (Beta1). (MOU 5)%
+* %{color:blue}Deployment of Cloud Scheduler to multiple production clusters with dynamic configuration querying (Beta2). (MOU 6)%
 
 p. 
-
+  
 * Deployment of a VM to multiple clusters with no load balancing between clusters. (RM)
 * Deployment of a VM to multiple clusters with rudimentary load balancing between clusters. (RM)
 * Deployment of a VM to multiple clusters with more sophisticated load balancing between clusters. (RM)
-* Deployment of a VM to multiple production clusters with performance enhancements to sophisticated load balancing, as required. (MOU 7)
+* %{color:green}Deployment of a VM to multiple production clusters with performance enhancements to sophisticated load balancing, as required.   (MOU 7)%
 
 p. 
 
@@ -151,7 +151,7 @@ p.
 * Utilize more sophisticated VM Deployment scheduling algorithm. (MOU 6)
 * Round Robin VM Deployment scheduling algorithm.
 * Utilize worst-case VM scheduling algorithm such that there is an even distribution between users of VM slots. (MOU 6)
-* Refine VM Deployment scheduling algorithm on multiple production clusters. (MOU 7)
+* %{color:green}Refine VM Deployment scheduling algorithm on multiple production clusters. (MOU 7)%
 * Clear finished jobs from the system.
 
 p. 
@@ -162,22 +162,22 @@ p.
 p. 
 
 * More sophisticated VM life-cycle management. (RM)
-* Refine VM life-cycle management on multiple production clusters. (RM)
+* %{color:green}Refine VM life-cycle management on multiple production clusters. (RM)%
 
 p. 
 
 * Rudimentary job execution fairness between users. (RM)
 * More sophisticated job execution fairness between users - anti-starvation model. (RM)
-* Refine job execution fairness between users on multiple production clusters. (RM)
+* %{color:green}Refine job execution fairness between users on multiple production clusters. (RM)%
 
 p. 
 
 * Detect VM provisioning failure.
-* Performance enhancement of VM provisioning.
+* %{color:green}Performance enhancement of VM provisioning.%
 
 p. 
 
-* Scalability - submit 100 jobs by one user with two VMs, specify memory, cpu, and network, to multiple provisioning system test beds, all jobs start execution.
+* Scalability - submit 100 jobs by one user with two VMs, specify memory, cpu, and network, to multiple provisioning system test beds,all jobs start execution.
 * Scalability - submit 100 jobs by multiple users with multiple VMs, specify multiple cores, to multiple provisioning system test beds, all jobs start execution.
 * Scalability - submit 1000 jobs by multiple users with multiple VMs, to multiple provisioning system test beds, all jobs start execution.
 
@@ -186,7 +186,7 @@ p.
 * Reliability - submit 10 jobs by one user with one VM to multiple provisioning system test beds, all jobs run.
 * Reliability - submit 100 jobs by one user with two VMs, specify memory, cpu, and network, to multiple provisioning system test beds, all jobs run.
 * Reliability - submit 100 jobs by multiple users with multiple VMs, specify multiple cores, to multiple provisioning system test beds, all jobs run.
-* Reliability - submit 1000 jobs by multiple users with multiple VMs, to multiple provisioning system test beds, all jobs run.
+* %{color:green}Reliability - submit 1000 jobs by multiple users with multiple VMs, to multiple provisioning system test beds, all jobs run.%
 
 p. 
 
@@ -222,3 +222,9 @@ References
 * HLD - CANFAR High Level Design
 * MOU - CANFAR Grid Infrastructure Statement of Work
 * RM - this Road Map
+
+CANFAR Project Plan
+Schedule:: 9.30, Phase 2 - Provisioning System Testbed Development
+%{color:red}Schedule:: 9.3, Phase 3 - Initial Production System Deployment and Beta 1 Prototype%
+%{color:blue}Schedule:: 9.4, Phase 4 – Multiple Production Cluster Deployment and Beta 2 Prototype%
+%{color:green}Schedule:: 9.5, Phase 5 – Bug Fixing and performance Improvements%
