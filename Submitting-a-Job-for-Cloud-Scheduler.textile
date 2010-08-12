@@ -4,7 +4,7 @@ Jobs meant to be run by VMs started by Cloud Scheduler need a few extra paramete
 
 
 * *Requirements = VMType =?= "your.vm.type"* : The type of VM that the job must run on. This is a custom attribute of the VM advertised to the Condor central manager. It should be specified on the VM's condor_config or condor_config.local file.
-*VMLoc* or *VMAMI* : The URL (for Nimbus) or AMI (for EC2-like clusters) of the image required for the job to run
+* *VMLoc* or *VMAMI* : The URL (for Nimbus) or AMI (for EC2-like clusters) of the image required for the job to run
 * VMCPUArch : The CPU architecture that the job requires. x86 or x86_64. Defaults to x86.
 * VMCPUCores : The number of CPU cores for the VM. Defaults to 1.
 * VMStorage : The amount of scratch storage space the job requires. (Currently ignored on EC2-like Clusters)
