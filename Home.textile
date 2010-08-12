@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+        "oldpatricka's HEP-GC-CANFAR wiki":/oldpatricka/HEP-GC-CANFAR
+        for more information.
