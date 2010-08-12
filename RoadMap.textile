@@ -15,7 +15,8 @@ This is the proof of concept deployment that was demonstrated at Banff Summit 09
 
 h3. Features
 * Booting of user created VMs when jobs are detected in the Condor queue.
-* Single cluster only
+* 1:1 VM to Job primitive scheduling system.
+* Limited support for VM parameter specification (currently: memory, CPU architecture, network)
 * No fairness
 * No more then 10 jobs at a time.
 
