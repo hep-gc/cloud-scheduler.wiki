@@ -42,4 +42,4 @@ Right now, we're moving from the proof of concept phase to something that someon
 
 h2. Source
 
-We keep the source on "GitHub"http://github.com/hep-gc/cloud-scheduler/network. Feel free to take a look at it. It's GPLv3 and Apache v2 dual-licensed.
+We keep the source on "GitHub":http://github.com/hep-gc/cloud-scheduler/ . Feel free to take a look at it. It's GPLv3 and Apache v2 dual-licensed.
