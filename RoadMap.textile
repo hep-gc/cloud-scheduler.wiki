@@ -54,6 +54,6 @@ h3. Features
 
 h3. Tasks
 
-* Fair schduling to first order for multiple users,  with 100 jobs each. Note that we don't expect perfectly fair scheduling to occur.
+* Fair scheduling to first order for multiple users,  with 100 jobs each. Note that the scheduler will provide a best-effort fairness mechanism -  we don't expect perfectly fair scheduling to occur.
 
 h2. Later versions...
