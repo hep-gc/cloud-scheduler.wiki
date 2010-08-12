@@ -22,7 +22,7 @@ h3. Features
 * Limited support for VM parameter specification (currently: memory, CPU architecture, network).
 * No VM life cycle management.
 * No fairness between users; no job priorities.
-* No more then 10 jobs at a time.
+* No more than 10 jobs at a time.
 
 h2. Version 0.1 
 
