@@ -82,6 +82,7 @@ p.
 * Network Core Node VM Shutdown. (CND 2.2.3)
 * Network Core Node - communicate authorization token to user VM. (CND 2.2.4)
 * Network Core Node - user VM joins CANFAR network. (CND 2.2.6)
+* Network Core Node - monitor currently running VMs (CND 2.2.4)
 
 p. 
 
