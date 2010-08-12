@@ -24,8 +24,9 @@ h3. Features
 * Investigate using EC2 spot pricing - "issue #96":http://github.com/hep-gc/cloud-scheduler/issues/issue/96
 * Make Job and Resource pool thread-safe - "issue #95":http://github.com/hep-gc/cloud-scheduler/issues/issue/95
 * Allow multiple jobs per VM - "issue #94":http://github.com/hep-gc/cloud-scheduler/issues/issue/94
-* Create Scheduling plugin system - "issue #98":http://github.com/hep-gc/cloud-scheduler/issues/issue/98
+* -Create Scheduling plugin system - "issue #98":http://github.com/hep-gc/cloud-scheduler/issues/issue/98- _moved to 0.7_
 * Memory based VM distribution/balancing - "issue #92":http://github.com/hep-gc/cloud-scheduler/issues/issue/92
+* Summary information for cloud_status -m - "issue #108":http://github.com/hep-gc/cloud-scheduler/issues/issue/108
 
 h2(#v05). Version 0.5
 
