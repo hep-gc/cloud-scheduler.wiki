@@ -38,7 +38,7 @@ Contact us if you're interested in knowing more.
 
 h2. Where are We Now?
 
-Right now, we're moving from the proof of concept phase to something that someone might actually use. Check out our [[RoadMap]] if you like.
+On December 2nd, we released version 0.1. It supports Nimbus and has basic support for Amazon EC2. Check out our [[RoadMap]] if you like.
 
 h2. Source
 
