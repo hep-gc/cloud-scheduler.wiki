@@ -88,7 +88,7 @@ h3. Goal:
 
 
 
-h2. Version 0.3
+h2(#v0.3). Version 0.3
 
 _Due approximately January 29_
 _Pushed to February 5_
