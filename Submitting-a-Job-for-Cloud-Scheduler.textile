@@ -23,7 +23,7 @@ Error      = script.error
 should_transfer_files = YES
 when_to_transfer_output = ON_EXIT
 # 
-# Run-environment requirements
+# Cloud Scheduler Attributes
 Requirements = VMType =?= "vm.for.script"
 +VMLoc         = "http://repository.tld/your.vm.img.gz"
 +VMAMI = "ami-dfasfds"
