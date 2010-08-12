@@ -82,7 +82,7 @@ h3. Tasks
 
 h3. Goal: 
 * 100 jobs at a time, 4 minutes, multiple users ( -not very fair- first come first serve). 100% job completion.
-* 100 jobs, 4 minutes, using multiple cores, different memory requirements (not guaranteed to work in fair way).
+* 100 jobs, 4 minutes,  _using multiple cores_ , different memory requirements (not guaranteed to work in fair way).
 
 
 
