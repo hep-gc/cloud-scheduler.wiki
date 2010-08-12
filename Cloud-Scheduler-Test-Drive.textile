@@ -1,4 +1,4 @@
-We've created an Amazon EC2 AMI to test out Cloud Scheduler. To run it, you'll need an EC2 account.
+We've created an Amazon EC2 AMI to test out Cloud Scheduler. To run it, you'll need an EC2 account. In addition, this tutorial only works on the us-east-1 region.
 
 First, create a cloudscheduler security group. We do this to avoid changing any of your default security settings.
 
@@ -10,9 +10,9 @@ $ ec2auth cloudscheduler -P udp -p 40000-40050
 $ ec2auth cloudscheduler -P tcp -p 9618
 $ ec2auth cloudscheduler -P udp -p 9618
 
-The test drive AMI id is ami-1fed0376, which you can start up with the following command (assuming you have a keypair called "ec2-keypair")
+The test drive AMI id is ami-f9ff1190, which you can start up with the following command (assuming you have a keypair called "ec2-keypair"). 
 
-bc. $ ec2run ami-1fed0376 -k ec2-keypair -g cloudscheduler
+bc. $ ec2run ami-f9ff1190 -k ec2-keypair -g cloudscheduler
 RESERVATION	r-68cfca00	698921978758	cloudscheduler
 INSTANCE	i-df6cfcb4	ami-1fed0376			pending	ec2-keypair	0		m1.small	2010-04-07T18:36:50+0000	us-east-1d	aki-9b00e5f2			monitoring-disabled
 
