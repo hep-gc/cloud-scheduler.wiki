@@ -61,20 +61,22 @@ _Pushed to January 8_
 In this release we make sure that we can boot VMs on all likely IaaS software. We improve our interactions with OpenNebula and Eucalyptus.
 
 h3. Features
-* Improved support for EC2-like clusters including OpenNebula and Eucalyptus
+* Improved support for EC2-like clusters including -OpenNebula- and Eucalyptus
+** _Amazon EC2 support added_.
 ** Make sure we can support the differences in the connection details between the cluster software
 * Give user ability to request multiple cores, scratch space when submitting a Condor Job
-* Refined life cycle management. 
+* Improved life cycle management. 
+** Eliminate VM instances when no jobs require them.
 ** Improvements will be based on the lessons learned during 0.1
 ** Astronomer input will be required to determine what is an improvement.
-* First attempt at basic fairness and throttling 
+* -First attempt at basic fairness and throttling-
 
 
 h3. Tasks
-* Second Draft of Software Design Specification
+* -Second Draft of Software Design Specification-
 
 h3. Goal: 
-* 100 jobs at a time, 4 minutes, multiple users (not very fair). 100% job completion.
+* 100 jobs at a time, 4 minutes, multiple users (-not very fair- first come first serve). 100% job completion.
 * 100 jobs, 4 minutes, using multiple cores, different memory requirements (not guaranteed to work in fair way)
 
 
@@ -88,15 +90,27 @@ h3. Features
 
 * Anti-starvation model for job fairness and throttling
 * Worst case VM scheduling such that there is an even distribution between between users of VM slots.
+* Improve life cycle management further
+** Ensure that there are no more running VMs than jobs requiring that VM type.
 
 h3. Tasks
 * Fair scheduling to first order for multiple users,  with 100 jobs each. Note that we don't expect perfectly fair scheduling to occur.
+* Second Draft of Software Design Specification.
 
 h3. Goals
 * 1000 jobs, 4 minute jobs, single user. 100% job completion.
 * 1000 jobs, 5 competing users (not guaranteed to work fairly)
 
+h2. Version 0.4
+
+h3. Features
+* Improve life cycle management
+** Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time.
+h3. Tasks
+h3. Goals
+
 h2. Version Next
+* Investigate supporting OpenNebula as query API matures (outstanding bugs fixed).
 * Pull dynamic cloud resource information from MDS (need to investigate MDS replacements).
 * high priority jobs
 ** something like either an express queue or alternatively preemption, or in SGE term override queue. This is important for things like night to night to night processing.
