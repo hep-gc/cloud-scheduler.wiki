@@ -38,7 +38,7 @@ Contact us if you're interested in knowing more.
 
 h2. Where are We Now?
 
-On December 2nd, we released version 0.1. It supports Nimbus and has basic support for Amazon EC2. Check out our [[RoadMap]] if you like.
+On January 11th, we released the Cloud Scheduler 0.2. It supports Nimbus and Amazon EC2, and features improvements in VM lifecycle management and scheduling. Check out our [[RoadMap]] if you like.
 
 h2. Source
 
