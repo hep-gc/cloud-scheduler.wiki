@@ -9,7 +9,7 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2. Version 0.0 
 
-h2(#vzerozero)
+h2(#v00).
 
 _Due November 12 Firm_
 _Released November 12_
