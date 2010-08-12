@@ -1,6 +1,22 @@
+This is the Cloud Scheduler Roadmap. It's designed to keep all parties interested in the development up to speed, in addition to keeping the developers on track. Please consider the road map as no written in stone but a flexible living document.
+
+Each release of the software will be deployed to a dedicated testing platform and evaluated during the next short development cycle. The goal being trackable and incremental improvements in both quality and features. 
+
+h2. Version 0.0
+
+_Due November 12 Firm_
+
+This is the proof of concept deployment that was demonstrated at Banff Summit 09. 
+
+h3. Features
+* Booting of user created VMs when jobs are detected in the Condor queue.
+* Single cluster only
+* No fairness
+* No more then 10 jobs at a time.
+
 h2. Version 0.1 
 
-_Due November 30_
+_Due approximately November 30_
 
 The goal of 0.1 is to have a minimally functional test environment that can be used by one or two cooperating testers (i.e. Astronomers).
 
@@ -23,7 +39,7 @@ h3. Goal
 
 h2. Version 0.2
 
-_Due December 18th?_
+_Due approximately December 18th?_
 
 In this release we make sure that we can boot VMs on all likely IaaS software. We improve our interactions with OpenNebula and Eucalyptus.
 
@@ -46,14 +62,13 @@ h3. Goal:
 
 h2. Version 0.3
 
-_Due January 29_
+_Due approximately January 29_
 
 h3. Features
 * Pull dynamic cloud resource information from MDS
 * Anti-starvation model for job fairness and throttling
 
 h3. Tasks
-
-* Fair scheduling to first order for multiple users,  with 100 jobs each. Note that the scheduler will provide a best-effort fairness mechanism -  we don't expect perfectly fair scheduling to occur.
+* Fair schduling to first order for multiple users,  with 100 jobs each. Note that we don't expect perfectly fair scheduling to occur.
 
 h2. Later versions...
