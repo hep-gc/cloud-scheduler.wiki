@@ -110,7 +110,7 @@ h3. Goals
 
 h2. Version 0.4
 
-_Due date undecided_
+_Mar 5_
 
 h3. Features
 * Improve life cycle management
