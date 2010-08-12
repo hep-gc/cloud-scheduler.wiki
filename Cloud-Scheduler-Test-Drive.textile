@@ -9,9 +9,9 @@ INSTANCE	i-df6cfcb4	ami-1fed0376			pending	ec2-keypair	0		m1.small	2010-04-07T18
 Next, open Condor's ports with ec2-authorize:
 
 bc. $ ec2auth default -P tcp -p 40000-40050
-$  ec2auth default -P udp -p 40000-40050
-$  ec2auth default -P tcp -p 9618
-$  ec2auth default -P udp -p 9618
+$ ec2auth default -P udp -p 40000-40050
+$ ec2auth default -P tcp -p 9618
+$ ec2auth default -P udp -p 9618
 
 One the image is booted, ssh as the root user to the machine, and read through the README.
 
