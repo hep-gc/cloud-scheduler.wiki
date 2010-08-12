@@ -7,12 +7,19 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
-h2(#v05). Version 0.5
 
-_Early May_
+h2(#v06). Version 0.6
+
+_June_
 
 h3. Features
 * Allow Cloud Scheduler to use proxy certificates, and boot VMs with user's certs, rather than community certs
+
+h2(#v05). Version 0.5
+
+_May 20_
+
+h3. Features
 * Move job polling and VM polling to their own threads for better responsiveness
 ** Right now, polling a condor schedd with 3000 jobs takes 20-30 minutes (!) which causes n VMs to take ~30*n minutes to start.
 * Option for graceful shutdown of VMs so running jobs will not be interrupted by Cloud Scheduler shutting down VMs to redistribute resources
