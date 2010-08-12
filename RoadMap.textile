@@ -34,10 +34,6 @@ h3. Features
  * cloud_status can display information about jobs
  * cloud_resources being pickled(persisted) to recover from crash
 
-h3. Tasks
-
-h3. Goals
-
 h2(#v04). Version 0.4
 
 _April 9_
