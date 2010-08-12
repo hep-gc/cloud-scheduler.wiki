@@ -20,6 +20,7 @@ h3. Features
 * Make Job and Resource pool thread-safe - "issue #95":http://github.com/hep-gc/cloud-scheduler/issues/issue/95
 * Allow multiple jobs per VM - "issue #94":http://github.com/hep-gc/cloud-scheduler/issues/issue/94
 * Create Scheduling plugin system - "issue #98":http://github.com/hep-gc/cloud-scheduler/issues/issue/98
+* Memory based VM distribution/balancing - "issue #92":http://github.com/hep-gc/cloud-scheduler/issues/issue/92
 
 h2(#v05). Version 0.5
 
