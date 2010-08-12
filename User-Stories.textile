@@ -1,3 +1,13 @@
+The CANFAR Data Processing Services are described in the <a href="https://www.astrosci.ca/twiki/pub/CANFAR/ArchivedDocuments/CANFARSoftwareHighLevelDesign_v1.0.pdf"> CANFAR Infrastructure High Level Design Document.</a>  The components of the Data Processing Services are being developed by both the HEP Group at the University of Victoria, and the CADC.  The division of responsibility for the development of the Data Processing Services, is identified in the <a href="https://www.astrosci.ca/twiki/pub/CANFAR/CurrentDocuments/hep_sow_V1.00.pdf"> CANFAR Grid Infrastructure Statement of Work.</a>
+
+The HEP Group is developing a Virtual Machine provisioning system call the Cloud Scheduler.  The Cloud Scheduler allows CANFAR VMs to be deployed remotely to clusters such that CANFAR jobs can be executed on those VMs.
+
+The following user stories are a description of the expected behaviour of the Cloud Scheduler software, as it responds to the identified user requests.  These stories describe which users are expected to interact with the Cloud Scheduler software, and what these users can do as part of that interaction.  This set of user stories defines the scope of the capabilities the Cloud Scheduler software will
+provide.
+
+The order of development for these user stories is identified by the priority of these stories.  This priority is set by the CADC, and is expected to change during the execution of the project.
+
+p. 
 # A single user submits a single job for execution on a constrained VM
    (a VM provided and maintained by the development team).
 # A single user submits a small number of jobs for execution on a constrained VM.  A small number
