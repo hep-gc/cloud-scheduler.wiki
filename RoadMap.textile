@@ -143,6 +143,6 @@ h3. Goals
 h2. Version Next
 * Investigate supporting OpenNebula as its query API matures (outstanding bugs must be fixed).
 * Pull dynamic cloud resource information from MDS (need to investigate MDS replacements).
-* Support a basic job priority scheme.
+* Support a more sophisticated job priority scheme.
 ** Ideas: an express queue or alternatively job preemption (in SGE terms, an "override queue"). This is important for things like night to night to night processing.
 * Save persistence data between application runs
