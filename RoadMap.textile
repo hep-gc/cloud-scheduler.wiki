@@ -37,7 +37,7 @@ h3. Features
 ** For example, VM life cycle managed by a default "time-to-live," after which the VM will be destroyed if not busy (executing jobs).
 ** Alternatively, a simple VM life cycle scheme in which a VM is shut down when no jobs exist that require its VM type.
 * Basic balanced scheduling between clusters. This should be considered a rudimentary first effort.
-* Able to boot VMs on EC2-like clusters focusing on Eucalyptus. 
+* Able to boot VMs on Amazon EC2. 
 
 h3. Tasks
 * First draft of Software Design Specification (SDS)
@@ -63,6 +63,7 @@ h3. Features
 ** Improvements will be based on the lessons learned during 0.1
 ** Astronomer input will be required to determine what is an improvement.
 * First attempt at basic fairness and throttling 
+* Able to boot VMs on EC2-like clusters focusing on Eucalyptus. 
 
 h3. Tasks
 * Second Draft of Software Design Specification
