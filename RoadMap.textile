@@ -2,29 +2,42 @@ h2. Version 0.1
 
 _Due November 30_
 
+The goal of 0.1 is to have a minimally functional test environment that can be used by one or two cooperating testers (i.e. Astronomers).
+
+h3. Features
 * Basic scheduling heuristic to boot a number of VMs for a set of jobs
-** For example, something smarter than the current 1:1 mapping of jobs to VMs
+** For example, job mapping n jobs to 1 vm. Version 0.0 is an unsophisticated 1:1 mapping.
+* Improved VM life cycle management
+** Configurable life cycle management. For example, the time to keep VMs running after job queue are empty.
+* Basic balanced scheduling between clusters. This should be considered a 
+* Able to boot VMs on EC2-like clusters focusing on Eucalyptus. 
+
+h3. Tasks
+* First draft of Software Design Specification (SDS)
 * Fully Documented install process
 * Expose all useful configuration options in configuration file.
 ** Document this
-* Simple VM life cycle management
-** Something slightly smarter than leaving all VMs booted until all jobs are done
-* Basic, first try balanced scheduling between clusters
-* Basic support for EC2-like clusters (Focus on Eucalyptus)
-* First draft of SDS
-* Goal: 10 jobs from one user at a time
+
+h3. Goal
+* 100 jobs from one user at a time. No fairness between users.
 
 h2. Version 0.2
 
 _Due December 18th?_
 
+h3. Features
 * Improved support for EC2-like clusters (Include OpenNebula)
-* Give user ability to request multiple cores, scratch space
-* More sophisticated life cycle management 
-** Exact changes necessary should be more obvious at release of 0.1
-* Second Draft of SDS
-* Goal: 100 jobs at a time, multiple users (not very fair)
-** Try to do some basic fairness and throttling 
+** Make sure we can use the query api with OpenNebula, and support the differences in the connection details.
+* Give user ability to request multiple cores, scratch space when submitting a Condor Job
+* More sophisticated life cycle management. Exact changes necessary should be more obvious at release of 0.1
+* First attempt at basic fairness and throttling 
+
+h3. Tasks
+* Second Draft of Software Design Specification
+
+h3. Goal: 
+* 100 jobs at a time, multiple users (not very fair)
+
 
 
 h2. Version 0.3
