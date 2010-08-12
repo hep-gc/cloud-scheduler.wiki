@@ -13,6 +13,7 @@ h2(#v06). Version 0.6
 _End of June_
 
 h3. Features
+* Add additional resources without causing service interruptions 
 * Allow Cloud Scheduler to boot VMs with submitting user's proxy certificates, rather than community certs - "issue #97":http://github.com/hep-gc/cloud-scheduler/issues/issue/97
 * Integration of the Cloud Aggregator tool to get up to date cloud information - "issue #84":http://github.com/hep-gc/cloud-scheduler/issues/issue/84
 * Investigate using EC2 spot pricing - "issue #96":http://github.com/hep-gc/cloud-scheduler/issues/issue/96
