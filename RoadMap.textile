@@ -60,14 +60,14 @@ _Due approximately December 18th_
 In this release we make sure that we can boot VMs on all likely IaaS software. We improve our interactions with OpenNebula and Eucalyptus.
 
 h3. Features
-* Improved support for EC2-like clusters (Include OpenNebula)
-** Make sure we can use the query api with OpenNebula, and support the differences in the connection details.
+* Improved support for EC2-like clusters including OpenNebula and Eucalyptus
+** Make sure we can support the differences in the connection details between the cluster software
 * Give user ability to request multiple cores, scratch space when submitting a Condor Job
 * Refined life cycle management. 
 ** Improvements will be based on the lessons learned during 0.1
 ** Astronomer input will be required to determine what is an improvement.
 * First attempt at basic fairness and throttling 
-* Able to boot VMs on EC2-like clusters focusing on Eucalyptus. 
+
 
 h3. Tasks
 * Second Draft of Software Design Specification
