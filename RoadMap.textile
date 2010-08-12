@@ -5,11 +5,11 @@ _Due November 30_
 The goal of 0.1 is to have a minimally functional test environment that can be used by one or two cooperating testers (i.e. Astronomers).
 
 h3. Features
-* Basic scheduling heuristic to boot a number of VMs for a set of jobs
+* Basic scheduling heuristic to boot x number of VMs for a set of jobs
 ** For example, job mapping n jobs to 1 vm. Version 0.0 is an unsophisticated 1:1 mapping.
 * Improved VM life cycle management
-** Configurable life cycle management. For example, the time to keep VMs running after job queue are empty.
-* Basic balanced scheduling between clusters. This should be considered a 
+** Configurable life cycle management. For example, the time to keep VMs running after job queues are empty.
+* Basic balanced scheduling between clusters. This should be considered a rudimentary first effort.
 * Able to boot VMs on EC2-like clusters focusing on Eucalyptus. 
 
 h3. Tasks
@@ -44,8 +44,11 @@ h2. Version 0.3
 
 _Due January 29_
 
-* Get cloud resource information from MDS
+h3. Features
+* Pull dynamic cloud resource information from MDS
 * Anti-starvation model for job fairness and throttling
-* Goal: fairish scheduling for multiple users, on the order of 100 jobs each
+
+h3.
+* Fair schduling to first order for multiple users,  with 100 jobs each. Note that we don't expect perfectly fair scheduling to occur.
 
 h3. Later versions...
