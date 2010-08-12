@@ -17,7 +17,7 @@ h3. Features
 * Booting of user created VMs when jobs are detected in the Condor queue.
 * 1:1 VM to Job primitive scheduling system.
 * Limited support for VM parameter specification (currently: memory, CPU architecture, network)
-* No fairness
+* No fairness between users; no job priorities.
 * No more then 10 jobs at a time.
 
 h2. Version 0.1 
