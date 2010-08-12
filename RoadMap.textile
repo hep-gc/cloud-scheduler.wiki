@@ -10,7 +10,7 @@ Development will occur on the dev branch and be merged into the master branch be
 h2(#v07). Version 0.7
 
 h3. Features
- * High priority jobs
+ * High priority jobs - "issue #111":http://github.com/hep-gc/cloud-scheduler/issues/issue/111
  * Allow multiple jobs per VM - "issue #94":http://github.com/hep-gc/cloud-scheduler/issues/issue/94
  * Create Scheduling plugin system - "issue #98":http://github.com/hep-gc/cloud-scheduler/issues/issue/98
 
