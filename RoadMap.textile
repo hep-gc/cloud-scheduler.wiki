@@ -114,7 +114,7 @@ _Due date undecided_
 
 h3. Features
 * Improve life cycle management
-** Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time.
+** Implement a grace period for destroying unneeded VMs - leave the last existing VM of a type alive for a set time. (likely low priority for Astronomers)
 
 h3. Tasks
 
