@@ -1,45 +1,4 @@
 h1. Cloud Scheduler
 
 __A cloud-enabled distributed resource manager backend__
-
-Cloud Scheduler manages virtual machines on Nimbus, Eucalyptus, and Amazong EC2 clouds to create an environment for batch job execution.
-
-Users submit their jobs to a Condor job queue, and Cloud Scheduler boots VMs to suit those jobs.
-
-h2. How Cloud Scheduler Fits into the Cloud / HPC Ecosystem
-
-!http://hep-gc.github.com/cloud-scheduler/cloudscheduler.png!
-
-Cloud Scheduler
-
-h2. How a User Interacts with Cloud Scheduler
-
-For the most part, a user doesn't interact with Cloud Scheduler at all. Everything should be automatic. Here's how it should work for the user:
-
- # Jane prepares a VM image loaded with the software she needs for processing, then uploads it to an image repository. It's also possible that this could have been done previously by one of her colleagues, or she picks a pre-cooked image.
- # Jane submits a bunch of processing jobs to a Condor pool. In the Condor jobs, she specifies regular Condor parameters, but also specifies a VM image that she would like her job to run on.
-# Jane then waits for her jobs to complete.
-# Jane gets her results.
-
-So to the user, the only difference from a traditional batch-queue system should be that she creates an image, and specifies it in her job description.
-
-h2. So What Does Cloud Scheduler Do Again?
-
-Cloud Scheduler acts after step 2 above. It looks at the job queue to discover which VM images are needed to complete the jobs in the queue, boots some VM images on the clusters it has access to. These VM images run the jobs from the queue, and Cloud Scheduler then shuts them down when they're no longer neccessary.
-
-We aim to support "Eucalyptus":http://open.eucalyptus.com/,  "OpenNebula":http://www.opennebula.org/, "Nimbus":http://workspace.globus.org, and Amazon EC2 on the backend.
-
-
-h2. Who Makes This?
-
-The University of Victoria High Energy Physics Grid Computing group (HEP-GC), along with the CANFAR project, and NRC-Sussex in Ottawa develop Cloud Scheduler. It will be used in CANFAR and in the HEP Legacy Data Project, both of which are NEP projects funded by CANARIE.
-
-Contact us if you're interested in knowing more.
-
-h2. Where are We Now?
-
-On January 11th, we released the Cloud Scheduler 0.2. It supports Nimbus and Amazon EC2, and features improvements in VM lifecycle management and scheduling. Check out our [[RoadMap]] if you like.
-
-h2. Source
-
-We keep the source on "GitHub":http://github.com/hep-gc/cloud-scheduler/ . Feel free to take a look at it. It's GPLv3 and Apache v2 dual-licensed.
+[[Roadmap]]
