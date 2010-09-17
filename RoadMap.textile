@@ -21,7 +21,7 @@ h2(#v08). Version 0.8
 _September 17_
 "0.8 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.8
 "0.8 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.8
-"Changes from 0.6":http://github.com/hep-gc/cloud-scheduler/compare/0.7...0.8
+"Changes from 0.7":http://github.com/hep-gc/cloud-scheduler/compare/0.7...0.8
 
 
 h3. Features
