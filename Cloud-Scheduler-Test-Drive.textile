@@ -15,7 +15,7 @@ bc. $ ec2run ami-f9ff1190 -k ec2-keypair -g cloudscheduler
 RESERVATION	r-68cfca00	698921978758	cloudscheduler
 INSTANCE	i-df6cfcb4	ami-f9ff1190			pending	ec2-keypair	0		m1.small	2010-04-07T18:36:50+0000	us-east-1d	aki-9b00e5f2			monitoring-disabled
 
-One the image is booted, ssh as the root user to the machine, and read through the README.
+Once the image is booted, ssh as the root user to the machine, and read through the README.
 
 bc. $ ssh -i ~/.ec2/id_rsa-ec2-keypair root@ec2-75-101-197-134.compute-1.amazonaws.com
 [root@ec2-75-101-197-134 ~]# cat README
