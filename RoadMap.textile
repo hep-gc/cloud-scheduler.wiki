@@ -7,6 +7,18 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v010). Version 0.10
+
+_Late December / Early January_
+
+h3. Features
+
+* Integrate MyProxy credential renewal
+* Nimbus credential delegation integration
+* Better selection of VMs for retirement 
+* Refactoring scheduling to allow plugins
+
+
 h2(#v09). Version 0.9
 
 _November 8_
