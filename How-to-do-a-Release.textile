@@ -29,7 +29,11 @@ Go to the roadmap page, and add links to the download page, and git tag on the r
 Download link pattern: http://github.com/hep-gc/cloud-scheduler/tarball/*x.x*
 Tag link pattern: http://github.com/hep-gc/cloud-scheduler/tree/*x.x*
 
-h1. 5. Increment version number in source code
+h1. 5. Upload new version to Pypi
+
+bc. $ python setup.py sdist upload
+
+h1. 6. Increment version number in source code
 
 Our version number is hard coded in two places in our code: the README and in cloudscheduler/==__version__==.py. Edit both these files in the dev branch to make this the version number for the next release, and push this back to github.
 
