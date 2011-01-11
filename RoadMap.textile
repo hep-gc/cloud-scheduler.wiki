@@ -9,14 +9,17 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2(#v010). Version 0.10
 
-_Late December / Early January_
+_January 11_
+"0.10 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.10
+"0.10 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.10
+"Changes from 0.8":http://github.com/hep-gc/cloud-scheduler/compare/0.9...0.10
 
 h3. Features
 
 * Integrate MyProxy credential renewal
 * Nimbus credential delegation integration
 * Better selection of VMs for retirement 
-* Refactoring scheduling to allow plugins
+* https image staging
 
 
 h2(#v09). Version 0.9
