@@ -7,6 +7,16 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v011). Version 0.11
+
+_TBA_
+
+h3. Features
+
+* Support for using multiple AMIs/EC2 clouds
+* VM IP output to aid with statistics via Munin
+* Bug Fixes re: cloud reconfigure / error VM handling
+
 h2(#v010). Version 0.10
 
 _January 11_
