@@ -15,7 +15,11 @@ h3. Features
 
 * Support for using multiple AMIs/EC2 clouds
 * VM IP output to aid with statistics via Munin
-* Bug Fixes re: cloud reconfigure / error VM handling
+* Bug Fixes re: cloud reconfigure / error VM handling / VM command timeouts
+* User share splitting amongst multiple VMs "issue #169":http://github.com/hep-gc/cloud-scheduler/issues/issue/169
+* Fixed user share allocation issue with clouds of different size / specs "issue #168":http://github.com/hep-gc/cloud-scheduler/issues/issue/168
+* Specify Target clouds for jobs to run on - "issue #151":http://github.com/hep-gc/cloud-scheduler/issues/issue/151
+
 
 h2(#v010). Version 0.10
 
