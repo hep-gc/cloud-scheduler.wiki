@@ -12,7 +12,8 @@ h2(#v012). Version 0.12
 _TBA_
 
 h3. Features
-Retire VMs before reaching maximum lifetime "issue #153":http://github.com/hep-gc/cloud-scheduler/issues/issue/153
+
+* Retire VMs before reaching maximum lifetime "issue #153":http://github.com/hep-gc/cloud-scheduler/issues/issue/153
 
 
 h2(#v011). Version 0.11
