@@ -16,12 +16,12 @@ h3. Features
 * Retire VMs before reaching maximum lifetime "issue #153":http://github.com/hep-gc/cloud-scheduler/issues/issue/153
 
 
-h2(#v011). Version 0.11
+h2(#v011). Version 0.11.2
 
 _March 8_
-"0.11 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.11
-"0.11 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.11
-"Changes from 0.10":http://github.com/hep-gc/cloud-scheduler/compare/0.10...0.11
+"0.11.2 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.11.2
+"0.11.2 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.11.2
+"Changes from 0.10":http://github.com/hep-gc/cloud-scheduler/compare/0.10...0.11.2
 
 h3. Features
 
