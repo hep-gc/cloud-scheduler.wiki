@@ -11,6 +11,9 @@ Jobs meant to be run by VMs started by Cloud Scheduler need a few extra paramete
 * VMMem : The amount of RAM that the VM requires.
 * VMNetwork : The type of networking required for your VM. Only used with Nimbus. Corresponds to Nimbus's network pool.
 * VMKeepAlive : Number of minutes a VM should stay up after job finishes
+* TargetClouds : A comma separated list of names of clouds that you would like your job to use
+* CSMyProxyServer : The hostname of the myproxy server you'd like to use for credential renewal
+* CSMyProxyCredsName : The name of your myproxy credentials
 
 h2. A sample job
 
