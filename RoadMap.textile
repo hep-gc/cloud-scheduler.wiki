@@ -9,11 +9,15 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2(#v012). Version 0.12
 
-_TBA_
+_April 4_
+"0.12 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.12
+"0.12 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.12
+"Changes from 0.11":http://github.com/hep-gc/cloud-scheduler/compare/0.11...0.12
 
 h3. Features
 
 * Retire VMs before reaching maximum lifetime "issue #153":http://github.com/hep-gc/cloud-scheduler/issues/issue/153
+* Lots of little bug fixes
 
 
 h2(#v011). Version 0.11.2
