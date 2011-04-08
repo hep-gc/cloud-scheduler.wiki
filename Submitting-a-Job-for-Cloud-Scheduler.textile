@@ -10,10 +10,14 @@ Jobs meant to be run by VMs started by Cloud Scheduler need a few extra paramete
 * VMStorage : The amount of scratch storage space the job requires in GB. (Currently ignored on EC2-like Clusters)
 * VMMem : The amount of RAM that the VM requires.
 * VMNetwork : The type of networking required for your VM. Only used with Nimbus. Corresponds to Nimbus's network pool.
+* VMInstanceType : The EC2 instance type of the VM requested. Only used with EC2 clouds like Amazon.
+* VMMaximumPrice : The maximum price in cents per hour for a VM (EC2 Only)
 * VMKeepAlive : Number of minutes a VM should stay up after job finishes
+* VMHighPriority : 1 (Optional flag) Indicates a high priority job to Cloud Scheduler - high priority job support can be enabled in the cloud_scheduler.conf
 * TargetClouds : A comma separated list of names of clouds that you would like your job to use
 * CSMyProxyServer : The hostname of the myproxy server you'd like to use for credential renewal
 * CSMyProxyCredsName : The name of your myproxy credentials
+* VMJobPerCore : bool - Assigns multiple slots to a multi-core VM 
 
 h2. A sample job
 
