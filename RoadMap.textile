@@ -14,6 +14,14 @@ _TBA_
 h3. Features
 
 * Retire VMs before reaching maximum lifetime "issue #153":http://github.com/hep-gc/cloud-scheduler/issues/issue/153
+* Cloud resources config information now available from cloud_status -l (used by monitoring)
+* Improvements to balancing behavior when using condor_off 
+* New cloud_resources option for enabling / disabling a cloud vs commenting it out entirely - cloud will not show up in cloud_status when disabled
+* Proxy Refreshing fixes
+* VM shutdown logging improvements - each shutdown/destroy should now be preceded with a message indicting a reason for the shutdown and the VM id number
+* Added proper resource tracking for Nimbus clusters with multiple network pools. 
+* Automated banning/filter of jobs for a set time so a CS will not repeatedly try to start a VM for a job that has a problem such as an expired proxy
+* cloud_status -a now lists the storage remaining on cloud
 
 
 h2(#v012). Version 0.12
