@@ -9,7 +9,10 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2(#v013). Version 0.13
 
-_TBA_
+_June 28_
+"0.13 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/0.13
+"0.13 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/0.13
+"Changes from 0.12":http://github.com/hep-gc/cloud-scheduler/compare/0.12...0.13
 
 h3. Features
 
