@@ -7,13 +7,20 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
-h2(#v013). Version 0.15
+h2(#v013). Version 1.0
 
-_TBD_
+_December 20_
+"0.14 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.0
+"0.14 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.0
+"Changes from 0.14":http://github.com/hep-gc/cloud-scheduler/compare/0.14...1.0
 
 h3. Features
 
-* coming soon
+* Admin Server added - can use cloud_admin to help manage CloudScheduler resources
+* FIFO Job Scheduling support
+* Option to limit total starting VMs to ease cloud load
+* Support for OpenStack clouds
+* General bug fixes and improvements
 
 h2(#v013). Version 0.14
 
