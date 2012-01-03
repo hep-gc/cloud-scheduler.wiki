@@ -10,9 +10,9 @@ Development will occur on the dev branch and be merged into the master branch be
 h2(#v013). Version 1.0.1
 
 _December 20_
-"1.0.1 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.0.1
-"1.0.1 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.0.1
-"Changes from 0.14":http://github.com/hep-gc/cloud-scheduler/compare/0.14...1.0.1
+"1.0.2 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.0.2
+"1.0.2 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.0.2
+"Changes from 0.14":http://github.com/hep-gc/cloud-scheduler/compare/0.14...1.0.2
 
 h3. Features
 
