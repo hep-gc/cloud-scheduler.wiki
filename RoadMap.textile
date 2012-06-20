@@ -7,6 +7,21 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v013). Version 1.2
+
+_June  20_
+"1.2 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.2
+"1.2 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.2
+"Changes from 1.0.2":http://github.com/hep-gc/cloud-scheduler/compare/1.1...1.2
+
+h3. Features
+
+* Cleaned up amount of debug logging
+* Option to get the VM Requirements from the condor Requirements
+* Optional proxy renewal time instead of the default 12 hours
+* User/Job Throttling options to restrict number of VMs a user has
+* Bug fixes, performance improvements
+
 h2(#v013). Version 1.1
 
 _March 20_
