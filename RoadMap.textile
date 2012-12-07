@@ -23,7 +23,7 @@ h2(#v013). Version 1.2
 _June  20_
 "1.2 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.2
 "1.2 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.2
-"Changes from 1.0.2":http://github.com/hep-gc/cloud-scheduler/compare/1.1...1.2
+"Changes from 1.1":http://github.com/hep-gc/cloud-scheduler/compare/1.1...1.2
 
 h3. Features
 
