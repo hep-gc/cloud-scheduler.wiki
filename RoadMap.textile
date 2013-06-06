@@ -41,6 +41,14 @@ _December 7_
 h3. Features
 
 * Bug fixes, performance improvements
+* Force Retire option in cloud_admin
+* Support for Repoman dual hypervisor urls
+* Support for StratusLab clouds
+* Support for IBM Smartcloud
+* CPU Core tracking for Nimbus cloud resources
+
+h3. Issues Resolved
+* Removed use of dictionary comprehension to keep Python 2.6 compatibility
 
 h2(#v013). Version 1.2
 
