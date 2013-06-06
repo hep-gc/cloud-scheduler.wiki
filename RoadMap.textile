@@ -25,7 +25,7 @@ h3. Issues resolved
 * avoid full shutdown of VMs in the event of a crash "issue #268":https://github.com/hep-gc/cloud-scheduler/issues/269
 * allow overallocation when vmtypes still retiring "issue #267":https://github.com/hep-gc/cloud-scheduler/issues/267
 * crash in CS condor_off "issue #265":https://github.com/hep-gc/cloud-scheduler/issues/265
-* fixes from splits of condor / cloud_scheduler worker scripts 
+* fixes from splits of condor / cloud_scheduler worker scripts "issue #260":https://github.com/hep-gc/cloud-scheduler/issues/260
 * vm.idle_start not always set so VMs not getting shutdown when no longer required "issue #259":https://github.com/hep-gc/cloud-scheduler/issues/259
 * cloud vm domain name for openstack clouds "issue #256":https://github.com/hep-gc/cloud-scheduler/issues/256
 * bad logging message unable to find condor machine foo in VM list even when in list "issue #255":https://github.com/hep-gc/cloud-scheduler/issues/255
