@@ -7,6 +7,27 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v013). Version 1.5
+
+_TBA_
+"1.5 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.5
+"1.5 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.5
+"Changes from 1.4.1":http://github.com/hep-gc/cloud-scheduler/compare/1.4.1...1.5
+
+h3. Features
+
+* Improved support for OpenStack clouds 
+* Updated Support for Google Compute Engine to api vbeta15
+* New Init scripts 
+* Passing userdata scripts (ie Puppet scripts) into VMs to run at boot via Content Helper
+* Support for using cloud names in the JDL instead of cloud hostnames
+* Bug fixes, performance improvements
+
+h3. Issues resolved
+* handling of defaults in config "issue #280":https://github.com/hep-gc/cloud-scheduler/issues/280
+* replaced condor_hold soap calls with cmdline ones for performance "issue #262":https://github.com/hep-gc/cloud-scheduler/issues/262
+
+
 h2(#v013). Version 1.4.1
 
 _May 28_
