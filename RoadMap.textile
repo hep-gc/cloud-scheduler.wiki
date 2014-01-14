@@ -24,7 +24,7 @@ h3. Features
 * Bug fixes, performance improvements
 
 h3. Issues resolved
-* handling of defaults in config "issue #280":https://github.com/hep-gc/cloud-scheduler/issues/280
+* Config related fixes: "issue #280":https://github.com/hep-gc/cloud-scheduler/issues/280 "issue #281":https://github.com/hep-gc/cloud-scheduler/issues/281 "issue #282":https://github.com/hep-gc/cloud-scheduler/issues/282 "issue #288":https://github.com/hep-gc/cloud-scheduler/issues/288
 * Detect when instances not found on ec2 clouds and remove automatically "issue #276":https://github.com/hep-gc/cloud-scheduler/issues/276
 * replaced condor_hold soap calls with cmdline ones for performance "issue #262":https://github.com/hep-gc/cloud-scheduler/issues/262
 
