@@ -10,9 +10,9 @@ Development will occur on the dev branch and be merged into the master branch be
 h2(#v013). Version 1.5
 
 _TBA_
-#"1.5 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.5
-#"1.5 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.5
-#"Changes from 1.4.1":http://github.com/hep-gc/cloud-scheduler/compare/1.4.1...1.5
+"1.5 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.5
+"1.5 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.5
+"Changes from 1.4.1":http://github.com/hep-gc/cloud-scheduler/compare/1.4.1...1.5
 
 h3. Features
 
