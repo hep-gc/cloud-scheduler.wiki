@@ -7,6 +7,24 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v013). Version 1.6
+
+_Feb 12_
+"1.6 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.6
+"1.6 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.6
+"Changes from 1.5":http://github.com/hep-gc/cloud-scheduler/compare/1.5...1.6
+
+h3. Features
+
+* Support for Cloud Aliases, can group clouds under a single alias
+* A default value for TargetClouds
+* Logging message improvements for debugging
+
+h3. Issues resolved
+* Allow AmazonEC2 Regions to be correctly used
+* Fixes to using the local condor_hold to continue moving away from Soap
+* Error handling of bad values in condor jdl
+
 h2(#v013). Version 1.5
 
 _Jan 20_
