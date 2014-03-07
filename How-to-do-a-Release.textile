@@ -33,7 +33,9 @@ h1. 5. Upload new version to Pypi
 
 bc. $ python setup.py sdist upload
 
-h1. 6. Increment version number in source code
+h1. 6. Announce new release on mailing list & twitter
+
+h1. 7. Increment version number in source code
 
 Our version number is hard coded in two places in our code: the README and in cloudscheduler/==__version__==.py. Edit both these files in the dev branch to make this the version number for the next release, and push this back to github.
 
