@@ -7,6 +7,21 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v013). Version 1.7
+
+_TBA_
+
+h3. Features
+
+* OpenStack Nova API support
+* Support for using Cloud-Init / AMI-Config style contextualization
+
+h3. Issues resolved
+
+* fixed some json creation errors while getting info from cloud_status
+* default spot pricing fixed
+* Improved handling of resolving AmazonEC2 instance hostnames
+
 h2(#v013). Version 1.6
 
 _Feb 12_
