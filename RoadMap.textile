@@ -10,8 +10,8 @@ Development will occur on the dev branch and be merged into the master branch be
 h2(#v013). Version 1.7
 
 _Aug 25_
-"1.6 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.7
-"1.6 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.7
+"1.7 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.7
+"1.7 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.7
 "Changes from 1.6":http://github.com/hep-gc/cloud-scheduler/compare/1.6...1.7
 
 h3. Features
