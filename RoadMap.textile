@@ -7,6 +7,24 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v013). Version 1.8
+
+_Feb 13_
+"1.8 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.8
+"1.8 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.8
+"Changes from 1.7":http://github.com/hep-gc/cloud-scheduler/compare/1.7...1.8
+
+h3. Features
+
+* Image fetching by uuid for OpenStack images and instancetypes
+* Cloud Alias use works for targets, images, and instancetypes
+* use cloud-init to handle all contextualization, supports multi-part mime messages
+
+h3. Issues resolved
+
+* cleaned up some unneeded config parameters for clouds
+* more exceptions caught
+
 h2(#v013). Version 1.7
 
 _Aug 25_
