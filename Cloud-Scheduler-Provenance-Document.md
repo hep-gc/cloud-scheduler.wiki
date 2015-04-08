@@ -7,8 +7,8 @@ Cloud Scheduler component's are all licensed as described in the [Cloud Schedule
 Cloud Scheduler Depends on:
 
  - Python 2.6+.
- - boto
- - nova API
+ - [boto](https://github.com/boto/boto)
+ - [Python novaclient](https://github.com/openstack/python-novaclient)
 
 ## Release and Deployment Criteria
 
