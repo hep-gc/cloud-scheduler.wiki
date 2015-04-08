@@ -14,4 +14,4 @@ Cloud Scheduler Depends on:
 
 Cloud Scheduler's source code is released on GitHub at: https://github.com/hep-gc/cloud-scheduler
 
-Release of the production versions of Cloud Scheduler are done at the discretion University of Victoria High Energy Physics Research Computing Group in consultation with the Shoal user community.
+Release of the production versions of Cloud Scheduler are done at the discretion University of Victoria High Energy Physics Research Computing Group in consultation with the Cloud Scheduler user community.
