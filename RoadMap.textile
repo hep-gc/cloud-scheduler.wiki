@@ -7,6 +7,25 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v013). Version 1.9
+
+_TBA_
+"1.8 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.9
+"1.8 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.9
+"Changes from 1.8":http://github.com/hep-gc/cloud-scheduler/compare/1.8...1.9
+
+h3. Features
+
+* Allow VMs to retire on restart after resource changes instead of shutdown
+* Retire/Kill a specified number of machines instead of just one or all
+* 
+
+h3. Issues resolved
+
+* Support OpenStack regions, https keystone auth
+* Improved handling of partitionable slots in HTCondor
+* 
+
 h2(#v013). Version 1.8
 
 _Feb 13_
