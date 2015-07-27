@@ -9,21 +9,23 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2(#v013). Version 1.9
 
-_TBA_
-"1.8 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.9
-"1.8 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.9
+_July 27_
+"1.9 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.9
+"1.9 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.9
 "Changes from 1.8":http://github.com/hep-gc/cloud-scheduler/compare/1.8...1.9
 
 h3. Features
 
 * Allow VMs to retire on restart after resource changes instead of shutdown
 * Retire/Kill a specified number of machines instead of just one or all
-* 
+* Adjust vm slot quotas via cloud_admin
 
 h3. Issues resolved
 
 * Support OpenStack regions, https keystone auth
 * Improved handling of partitionable slots in HTCondor
+* ec2 spot id output for being able to manage spot instances that are not booting
+* Handling of condor partitionable slots
 * 
 
 h2(#v013). Version 1.8
