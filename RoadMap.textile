@@ -7,6 +7,18 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v013). Version 1.10
+
+_tba_
+
+h3. Features
+
+* Cloud state persisted between restarts - state controlled by cloud_admin instead of resources.conf
+
+h3. Issues resolved
+
+* tba
+
 h2(#v013). Version 1.9.2
 
 _July 29_
