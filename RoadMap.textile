@@ -21,6 +21,7 @@ h3. Issues resolved
 
 * Updated OpenStack clouds to v2 client and using keystone sessions #389
 * cloud init userdata on OpenStack clouds now being zipped to try and stay under the 16K limit
+* Fixed support for http located user cloud config files
 
 h2(#v013). Version 1.9.2
 
