@@ -14,10 +14,13 @@ _tba_
 h3. Features
 
 * Cloud state persisted between restarts - state controlled by cloud_admin instead of resources.conf
+* Option to have CS remove classads from HTCondor instead of letting them expire if they don't go away during VM shutdown
+* Default cloud init file set in conf to handle injection of the modified condor init script
 
 h3. Issues resolved
 
-* tba
+* Updated OpenStack clouds to v2 client and using keystone sessions #389
+* cloud init userdata on OpenStack clouds now being zipped to try and stay under the 16K limit
 
 h2(#v013). Version 1.9.2
 
