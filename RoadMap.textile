@@ -17,12 +17,14 @@ h3. Features
 * Option to have CS remove classads from HTCondor instead of letting them expire if they don't go away during VM shutdown #393
 * Default cloud init file set in conf to handle injection of the modified condor init script #392
 * Option to require additional comments on cloud_admin commands to help track changes #388
+* Validation of yaml files and holding jobs that fail #394
 
 h3. Issues resolved
 
 * Updated OpenStack clouds to v2 client and using keystone sessions #389
 * cloud init userdata on OpenStack clouds now being zipped to try and stay under the 16K limit
 * Fixed support for http located user cloud config files
+* Cleanup missing spot instances #396
 
 h2(#v013). Version 1.9.2
 
