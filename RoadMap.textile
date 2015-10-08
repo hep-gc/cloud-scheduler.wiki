@@ -25,6 +25,8 @@ h3. Issues resolved
 * cloud init userdata on OpenStack clouds now being zipped to try and stay under the 16K limit
 * Fixed support for http located user cloud config files
 * Cleanup missing spot instances #396
+* Fixed use of the default key for AMIs and InstanceTypes #400
+
 
 h3. Known Issues
 
