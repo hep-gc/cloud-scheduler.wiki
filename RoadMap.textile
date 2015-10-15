@@ -7,12 +7,12 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
-h2(#v013). Version 1.10
+h2(#v013). Version 1.10.2
 
-_Oct 8_
-"1.10 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.10
-"1.10 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.10
-"Changes from 1.9.2":http://github.com/hep-gc/cloud-scheduler/compare/1.9.2...1.10
+_Oct 15_
+"1.10.2 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.10.2
+"1.10.2 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.10.2
+"Changes from 1.9.2":http://github.com/hep-gc/cloud-scheduler/compare/1.9.2...1.10.2
 
 h3. Features
 
@@ -21,6 +21,7 @@ h3. Features
 * Default cloud init file set in conf to handle injection of the modified condor init script #392
 * Option to require additional comments on cloud_admin commands to help track changes #388
 * Validation of yaml files and holding jobs that fail #394
+* KeepAlive time can be set on a cloud
 
 h3. Issues resolved
 
