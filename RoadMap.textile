@@ -7,6 +7,23 @@ p=. !http://hep-gc.github.com/cloud-scheduler/roadmap.png!
 *Branch Plan*
 Development will occur on the dev branch and be merged into the master branch before each release. The master will then be tagged. Should show stopper bugs appear before the next short release cycle they will be patched directly in both the dev and master branches.
 
+h2(#v013). Version 1.11
+
+_TBA_
+
+h3. Features
+
+* Support for using syslog #408
+* Can set a maximum allowed vm KeepAlive time #409
+
+h3. Issues resolved
+
+* Race condition fixed on KeepAlive times #407
+
+h3. Known Issues
+
+* There seems to be a problem using the latest python-novaclient version 2.30+, known working versions are 2.27.0, and 2.28.2
+
 h2(#v013). Version 1.10.2
 
 _Oct 15_
