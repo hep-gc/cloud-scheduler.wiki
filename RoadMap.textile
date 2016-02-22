@@ -10,6 +10,9 @@ Development will occur on the dev branch and be merged into the master branch be
 h2(#v013). Version 1.11
 
 _Feb 22_
+"1.11 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.11
+"1.11 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.11
+"Changes from 1.10.2":http://github.com/hep-gc/cloud-scheduler/compare/1.10.2...1.11
 
 h3. Features
 * Azure cloud support #404
