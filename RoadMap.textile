@@ -9,16 +9,20 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2(#v013). Version 1.11
 
-_TBA_
+_Feb 22_
 
 h3. Features
-
+* Azure cloud support #404
+* Replaced existing XMLRPCServers with a REST interface #412
 * Support for using syslog #408
 * Can set a maximum allowed vm KeepAlive time #409
+* Put in checks when loading cloud_resources.conf #414
 
 h3. Issues resolved
 
 * Race condition fixed on KeepAlive times #407
+* Improvements to default yaml for condor setup
+* Fixed a typing problem when counting slots
 
 h3. Known Issues
 
