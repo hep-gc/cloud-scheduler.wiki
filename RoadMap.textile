@@ -9,16 +9,18 @@ Development will occur on the dev branch and be merged into the master branch be
 
 h2(#v013). Version 1.12
 
-_tba_
--- "1.12 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.12 --
--- "1.12 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.12 --
--- "Changes from 1.11":http://github.com/hep-gc/cloud-scheduler/compare/1.11...1.12 --
+_Jan 30_
+"1.12 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.12
+"1.12 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.12
+"Changes from 1.11":http://github.com/hep-gc/cloud-scheduler/compare/1.11...1.12
 
 h3. Features
-* tba
+* Beta support for OpenNebula
+* Replaced xmlrpc servers with REST and web.py
+* Can use multiple azure service containers to go past the container vm limit
 
 h3. Issues resolved
-
+* Fixed some issues with Azure related to vm roles vs deployments and containers
 * Nimbus support removed
 * IBM SmartCloud support removed
 
