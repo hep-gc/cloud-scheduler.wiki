@@ -10,8 +10,8 @@ Development will occur on the dev branch and be merged into the master branch be
 h2(#v013). Version 1.12.2
 
 _Jul 27_
-"1.12.1 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.12.2
-"1.12.1 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.12.2
+"1.12.2 Git Tag":http://github.com/hep-gc/cloud-scheduler/tree/1.12.2
+"1.12.2 Tarball":http://github.com/hep-gc/cloud-scheduler/tarball/1.12.2
 "Changes from 1.11":http://github.com/hep-gc/cloud-scheduler/compare/1.11...1.12.2
 
 h3. Features
